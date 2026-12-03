@@ -72,3 +72,5 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+## Git &amp; GitHub Foundations Lab 
+### Overview This section documents the completion of \*\*Lab 0: Git &amp; GitHub Foundations\*\*, focusing on the core Git workflow and GitHub collaboration lifecycle.
